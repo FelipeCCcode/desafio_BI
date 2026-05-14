@@ -1,0 +1,19 @@
+# Ambientes Virtuais
+venv/
+env/
+.venv/
+
+# Variáveis de Ambiente
+.env
+
+# Arquivos gerados pelo Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDEs
+.vscode/
+.idea/
+
+# PDFs (para evitar que PDFs de teste sejam submetidos ao git sem querer)
+*.pdf
